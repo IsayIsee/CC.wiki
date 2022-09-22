@@ -3,7 +3,7 @@
 编译环境
 CentOS 7
 
-系统依赖
+系统环境依赖
 python-devel
 openssl-devel
 bzip2-devel
@@ -19,3 +19,4 @@ libxlst-devel
 libuuid
 libuuid-devel
 flex
+
